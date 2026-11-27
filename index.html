@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html><head><meta name="viewport" content="width=device-width, initial-scale=1.0"><style>
+body{background:black;color:white;text-align:center;font-family:Arial;padding:10px}
+.big{font-size:28px;font-weight:bold;color:yellow;text-shadow:0 0 15px red,0 0 25px cyan;animation:fly 3.5s infinite}
+@keyframes fly{0%{transform:translateX(-100%);opacity:0}20%{transform:translateX(0);opacity:1}80%{transform:translateX(20%);opacity:1}100%{transform:translateX(100%);opacity:0}}
+.star{font-size:60px;display:inline-block;animation:dance .8s infinite}
+@keyframes dance{0%{transform:translateY(0) rotate(0)}25%{transform:translateY(-15px) rotate(15deg)}50%{transform:translateY(0) rotate(-15deg)}75%{transform:translateY(-10px) rotate(15deg)}100%{transform:translateY(0)}}
+.rainbow{animation:rainbow 1s infinite;font-size:22px;font-weight:bold}
+@keyframes rainbow{0%{color:red}25%{color:yellow}50%{color:lime}75%{color:cyan}100%{color:magenta}}
+button{background:lime;padding:16px;font-size:20px;font-weight:bold;border-radius:20px;width:100%;max-width:320px}
+input{padding:14px;font-size:18px;width:100%;max-width:320px;border-radius:12px;text-align:center}
+</style></head><body>
+<h1 style="color:cyan">EMMY AI 🔥</h1><p>Creator: Emmysaint</p>
+<p>Type your name:</p><input id="name" placeholder="Type Emmysaint1 or Chijioke"><br><br>
+<button onclick="show()">SHOW ME WHO I AM 😎</button>
+<div id="show" style="display:none;margin-top:25px"><div class="big" id="mainText"></div><div><span class="star">⭐</span><span class="star">👑</span><span class="star">⭐</span></div><p class="rainbow" id="subText"></p><p id="extraText"></p><p style="color:lime">Made by Emmysaint</p></div>
+<script>
+function show(){let n=document.getElementById("name").value.trim().toLowerCase();document.getElementById("show").style.display="block";let m=document.getElementById("mainText"),s=document.getElementById("subText"),e=document.getElementById("extraText");
+if(n==="emmysaint1"||n==="emmysaint"||n==="emmy"){m.innerText="EMMYSAINT\nIS MY CREATOR 👑";m.style.color="gold";s.innerText="🎊 HE'S THE BOSS! 🎊";e.innerText="Emmysaint created EMMY AI! Respect the Boss!";}
+else if(n==="chijioke"){m.innerText="CHIJIOKE\nYOU ARE DIDDY 😂🔥";m.style.color="yellow";s.innerText="🎉 NO 1 DIDDY IN THE WORLD 🎉";e.innerText="Chijioke = Diddy Forever!";}
+else if(n===""){m.innerText="TYPE YOUR NAME FIRST 😅";s.innerText="";e.innerText="";}
+else{m.innerText=n.toUpperCase()+"\nYOU ARE A LEGEND 🔥";s.innerText="🎉 WELCOME TO EMMY AI 🎉";e.innerText="Made by Emmysaint";}}
+</script></body></html>
